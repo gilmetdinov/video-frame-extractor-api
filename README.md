@@ -25,6 +25,8 @@ Python 3.9+ or Node 18+, no packages to install.
 | [examples/curl.sh](examples/curl.sh) | One curl command, scene mode |
 | [examples/local_pyav.py](examples/local_pyav.py) | The same idea without Apify: PyAV on your own machine |
 
+How the seeking and the scene detection work, with the code: [Extract frames from a video URL in Python without downloading the file](https://dev.to/picdev/extract-frames-from-a-video-url-in-python-without-downloading-the-file-3cpn).
+
 ## Modes
 
 ```bash
